@@ -1,4 +1,4 @@
-# CRUD de Productos con Docker Compose y MariaDB (Primary + Réplica)
+# Docker Compose y MariaDB - Setting
 
 Aplicación web distribuida para gestionar un catálogo de productos (crear, listar, editar y eliminar) con **separación de lecturas y escrituras** sobre MariaDB replicado, orquestada íntegramente con Docker Compose.
 
